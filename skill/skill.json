@@ -1,0 +1,65 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-AU": {
+          "name": "House Voice",
+          "summary": "Speaks messages from your Hubitat hub.",
+          "description": "Speaks messages from your own Hubitat hub. Private development skill.",
+          "examplePhrases": [
+            "Alexa, open house voice"
+          ],
+          "keywords": []
+        },
+        "en-GB": {
+          "name": "House Voice",
+          "summary": "Speaks messages from your Hubitat hub.",
+          "description": "Speaks messages from your own Hubitat hub. Private development skill.",
+          "examplePhrases": [
+            "Alexa, open house voice"
+          ],
+          "keywords": []
+        },
+        "en-US": {
+          "name": "House Voice",
+          "summary": "Speaks messages from your Hubitat hub.",
+          "description": "Speaks messages from your own Hubitat hub. Private development skill.",
+          "examplePhrases": [
+            "Alexa, open house voice"
+          ],
+          "keywords": []
+        },
+        "en-CA": {
+          "name": "House Voice",
+          "summary": "Speaks messages from your Hubitat hub.",
+          "description": "Speaks messages from your own Hubitat hub. Private development skill.",
+          "examplePhrases": [
+            "Alexa, open house voice"
+          ],
+          "keywords": []
+        },
+        "en-IN": {
+          "name": "House Voice",
+          "summary": "Speaks messages from your Hubitat hub.",
+          "description": "Speaks messages from your own Hubitat hub. Private development skill.",
+          "examplePhrases": [
+            "Alexa, open house voice"
+          ],
+          "keywords": []
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Private development skill. Not for publication.",
+      "category": "SMART_HOME"
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "PASTE_THE_ADDRESS_FROM_THE_HOUSE_VOICE_APP",
+          "sslCertificateType": "Trusted"
+        }
+      }
+    },
+    "manifestVersion": "1.0"
+  }
+}

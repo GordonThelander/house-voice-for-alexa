@@ -1,0 +1,4 @@
+.ask/
+ask-resources.json
+*.local.json
+node_modules/
