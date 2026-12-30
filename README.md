@@ -2,7 +2,7 @@
 
 Speak any text from a Hubitat hub on any Echo, in Alexa's own voice, using official Amazon routes only (no cookies).
 
-**First of all: this works, provided you follow the instructions below exactly, step by step, without skipping anything.** Every step here was proven on a real hub and real Echos. Every failure I hit along the way came from a missed or mistyped step, and each one is covered in Troubleshooting.
+**First of all: this works, provided you follow the instructions below exactly, step by step, without skipping anything.** Every step here was proven on my own hub and Echos. This is different from Echo Speaks because it uses only Amazon's official routes. It never logs in to your Amazon account while running: setup signs in once through Amazon's own developer sign-in, and the script removes that sign-in afterwards. It stores no Amazon cookies and needs no server of its own. So the sign-in changes that keep breaking Echo Speaks don't touch it. Like anything on Alexa, it still depends on Amazon keeping its routines and development skills working. Every failure I hit along the way came from a missed or mistyped step, and each one is covered in Troubleshooting.
 
 You need to be comfortable with:
 - pasting app and driver code into your hub's **Apps Code** and **Drivers Code**, and turning on OAuth for an app
