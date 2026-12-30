@@ -74,13 +74,7 @@ Nothing in that chain logs in as you, stores cookies or scrapes a web page. If A
 
 ### Why it's a private skill that every user sets up for themselves
 
-I'd rather publish one skill that everyone just enables. Here is what stands in the way:
-
-- **Security check.** Amazon requires a published skill to check every request's cryptographic signature ([Amazon's requirement](https://developer.amazon.com/en-US/docs/alexa/custom-skills/host-a-custom-skill-as-a-web-service.html)). I couldn't do that check inside a Hubitat app, which can't fetch and verify Amazon's certificate chain. A private development skill works without that check.
-- **A server in the middle.** A published skill has one address for everyone. That means a cloud service that does the signature check, links each user's Amazon account to their own hub, and keeps running and paid for indefinitely, plus a privacy policy and Amazon's certification review.
-- **Testing.** Amazon's beta test allows at most **500 testers** and runs for at most **90 days**, which can't be extended ([Amazon's beta testing page](https://developer.amazon.com/en-US/docs/alexa/custom-skills/skills-beta-testing-for-alexa-skills.html)). To pass certification, enough people in each country (AU, US, UK, CA, IN) and on different Echo models would need to install it, test it and report back inside that window.
-
-**I'm happy to do it if people are willing to put their shoulder to the wheel:** testers in each country who'll follow a test script and report back within the 90 days, and someone willing to help build and run the small cloud service. If that's you, say so in the forum thread.
+It's private because a published skill must check Amazon's signature on every request, and I couldn't do that inside a Hubitat app. A private development skill works without that check. What publishing would take, and the help I'd need, is at the top of this page under **What it would take to make this a public Alexa skill**.
 
 Until then, the private skill route works today, costs nothing, and takes about 20 minutes per house.
 
