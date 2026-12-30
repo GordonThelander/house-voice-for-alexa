@@ -13,6 +13,17 @@ You need to be comfortable with:
 
 **This is for the developer community, not general users.** It can't be released to the general user community unless someone can package it more simply, and that is beyond my skill. If you can, please say so in the forum thread.
 
+## What it would take to make this a public Alexa skill
+
+The goal would be one certified skill that anyone simply enables in the Alexa app, with no developer account, script or Node.js. Getting there needs:
+
+1. **A cloud service run for everyone.** Amazon requires a published skill to check the cryptographic signature on every request ([Amazon's requirement](https://developer.amazon.com/en-US/docs/alexa/custom-skills/host-a-custom-skill-as-a-web-service.html)), and I couldn't do that inside a Hubitat app. A small service would have to do the check, know which hub belongs to which Amazon user, and pass each request on to the right hub. Someone has to build it, host it, pay for it and keep it running for as long as people use it.
+2. **Account linking**, so each user connects their own Amazon account to their own hub, plus a privacy policy and terms of use.
+3. **Amazon's beta test and certification.** A beta test allows at most 500 testers and lasts at most 90 days, and it can't be extended ([Amazon's beta testing page](https://developer.amazon.com/en-US/docs/alexa/custom-skills/skills-beta-testing-for-alexa-skills.html)). Inside that window it needs testers in each country (Australia, the US, the UK, Canada and India) and on different Echo models, following a test script and reporting back. Then it goes through Amazon's certification review.
+4. **Ongoing support** whenever Amazon or Hubitat change something.
+
+**I'm willing to do it, but I'd need a lot of participants to help:** beta testers in every one of those countries, and at least one person who can help build and run the cloud service. If that's you, say so in the forum thread.
+
 House Voice lets any rule on your hub say **any text** on **any Echo you choose**, in Alexa's own voice.
 It uses only official Amazon routes: Hubitat's own Alexa skill, an Alexa routine, and a private
 Alexa skill in your own free Amazon developer account. It doesn't need cookies, a server, Home
