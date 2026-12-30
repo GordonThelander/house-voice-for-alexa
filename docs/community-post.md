@@ -1,6 +1,6 @@
 # [RELEASE] Alexa Voice
 
-**First of all: this works, provided you follow the instructions below exactly, step by step, without skipping anything.** Every step here was proven on my own hub and Echos. This is different from Echo Speaks because it uses only Amazon's official routes. It never logs in to your Amazon account while running: setup signs in once through Amazon's own developer sign-in, and the script removes that sign-in afterwards. It stores no Amazon cookies and needs no server of its own. So the sign-in changes that keep breaking Echo Speaks don't touch it. Like anything on Alexa, it still depends on Amazon keeping its routines and development skills working. Every failure I hit along the way came from a missed or mistyped step, and each one is covered in Troubleshooting.
+**First of all: this works, provided you follow the instructions below exactly, step by step, without skipping anything.** Every step here was proven on my own hub and Echos. This is different from Echo Speaks because it uses only Amazon's official routes. It never logs in to your Amazon account while running: setup signs in once through Amazon's own developer sign-in, and the script removes that sign-in afterwards. It stores no Amazon cookies and needs no server of its own: Node.js is only used once, on your computer, to run the setup script, and nothing of it keeps running afterwards. So the sign-in changes that keep breaking Echo Speaks don't touch it. Like anything on Alexa, it still depends on Amazon keeping its routines and development skills working. Every failure I hit along the way came from a missed or mistyped step, and each one is covered in Troubleshooting.
 
 You need to be comfortable with:
 - pasting app and driver code into your hub's **Apps Code** and **Drivers Code**, and turning on OAuth for an app
@@ -13,7 +13,7 @@ You need to be comfortable with:
 
 House Voice lets any rule on your hub say **any text** on **any Echo you choose**, in Alexa's own voice.
 It uses only official Amazon routes: Hubitat's own Alexa skill, an Alexa routine, and a private
-Alexa skill in your own free Amazon developer account. It doesn't need cookies, a server, Home
+Alexa skill in your own free Amazon developer account. It doesn't need cookies, a server that keeps running, Home
 Assistant, an AWS account or a paid service.
 
 It has been tested on four speakers in one house: two Echos, an Echo Dot and a WiiM player with Alexa
